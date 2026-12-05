@@ -23,6 +23,7 @@
       "verified_live": "2026-12-05T15:50Z",
       "notes": "RSS WordPress; municípios e vigência em texto livre; 10 itens por leitura",
       "max_bytes": 3000000,
+      "timeout_seconds": 60,
       "enabled": true
     }
   },

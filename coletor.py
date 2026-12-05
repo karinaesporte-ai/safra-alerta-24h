@@ -373,7 +373,7 @@ def run(cfg, db_path, out_path, fixtures=None, now=None):
                             raise FetchError('fonte_indisponivel_simulada')
                         body, meta = f.read_bytes(), {}
                     else:
-                        body, meta = fetch(scfg['url'], scfg['max_bytes'], cfg['collector_timeout_seconds'] / 4, cond)
+                        body, meta = fetch(scfg['url'], scfg['max_bytes'], scfg.get('timeout_seconds', cfg['collector_timeout_seconds'] / 4), cond)
                     if body is not None:
                         recs = parser(body, cfg['municipalities'], cfg)
                         store(db, recs, at)
