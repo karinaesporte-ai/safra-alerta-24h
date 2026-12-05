@@ -19,6 +19,7 @@ import os
 import re
 import sqlite3
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -85,6 +86,17 @@ def fetch(url, max_bytes, timeout, cond):
         reason = getattr(e, 'reason', e)
         detail = type(reason).__name__ + ':' + str(getattr(reason, 'reason', '') or getattr(reason, 'errno', '') or '')
         raise FetchError(('URLError:' if isinstance(e, urllib.error.URLError) else '') + detail[:60])
+
+
+def fetch_retry(url, max_bytes, timeout, cond):
+    # Uma nova tentativa só para conexão derrubada no meio (não para timeout nem HTTP).
+    try:
+        return fetch(url, max_bytes, timeout, cond)
+    except FetchError as e:
+        if not any(k in str(e) for k in ('RemoteDisconnected', 'ConnectionReset', 'IncompleteRead')):
+            raise
+        time.sleep(3)
+        return fetch(url, max_bytes, timeout, cond)
 
 
 # ---------------------------------------------------------------- adaptadores
@@ -373,7 +385,7 @@ def run(cfg, db_path, out_path, fixtures=None, now=None):
                             raise FetchError('fonte_indisponivel_simulada')
                         body, meta = f.read_bytes(), {}
                     else:
-                        body, meta = fetch(scfg['url'], scfg['max_bytes'], scfg.get('timeout_seconds', cfg['collector_timeout_seconds'] / 4), cond)
+                        body, meta = fetch_retry(scfg['url'], scfg['max_bytes'], scfg.get('timeout_seconds', cfg['collector_timeout_seconds'] / 4), cond)
                     if body is not None:
                         recs = parser(body, cfg['municipalities'], cfg)
                         store(db, recs, at)
