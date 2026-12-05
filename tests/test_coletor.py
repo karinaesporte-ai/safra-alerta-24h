@@ -59,6 +59,20 @@ class Aceitacao(Base):
         self.assertNotIn('900002/2026', self.ids(todos))  # MG
         self.assertNotIn('urn:oid:2.49.0.0.76.0.2026.99002.1', self.ids(todos))
 
+    def test_novas_cidades_e_homonimos_de_sao_jose(self):
+        src = (FIX / 'dcsc_rss.xml').read_text(encoding='utf-8')
+        a = src.rfind('<item>', 0, src.index('?p=90003'))
+        b = src.index('</item>', a) + 7
+        item = src[a:b]
+        def var(pid, munis):
+            return item.replace('?p=90003', '?p=' + pid).replace('Santa Rosa do Sul, Praia Grande e Braço do Norte', munis)
+        body = src[:a] + var('91001', 'São José do Cedro e São José do Cerrito') + var('91002', 'São José, Palhoça e Florianópolis') + var('91003', 'Santo Amaro da Imperatriz e Águas Mornas') + src[b:]
+        c = cfg()
+        recs = {r['source_id'].rsplit('=', 1)[1]: r for r in coletor.parse_dcsc(body.encode('utf-8'), c['municipalities'], c)}
+        self.assertNotIn('91001', recs)
+        self.assertEqual(sorted(recs['91002']['cities']), ['4205407', '4211900', '4216602'])
+        self.assertEqual(sorted(recs['91003']['cities']), ['4200606', '4215703'])
+
     def test_atualizacao_sem_duplicar(self):
         _, s = self.run_at()
         self.assertIn('900003/2026', self.ids(s['ativos']))

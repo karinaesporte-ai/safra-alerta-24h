@@ -1,7 +1,17 @@
 {
   "version": "2.1",
   "timezone": "America/Sao_Paulo",
-  "municipalities": {"4201109": "Anitápolis", "4214300": "Rancho Queimado", "4200903": "Angelina", "4215604": "Santa Rosa de Lima"},
+  "municipalities": {
+    "4201109": "Anitápolis",
+    "4214300": "Rancho Queimado",
+    "4200903": "Angelina",
+    "4215604": "Santa Rosa de Lima",
+    "4215703": "Santo Amaro da Imperatriz",
+    "4200606": "Águas Mornas",
+    "4211900": "Palhoça",
+    "4216602": "São José",
+    "4205407": "Florianópolis"
+  },
   "official_alerts_page": "https://www.defesacivil.sc.gov.br/alerta/",
   "sources": {
     "idap_cap": {
@@ -29,8 +39,19 @@
   },
   "dcsc_region_candidates": {
     "_aviso": "Mapa NÃO confirmado pela Defesa Civil SC. Avisos que citam só a região ficam sempre como abrangência incerta.",
-    "Grande Florianópolis": ["4201109", "4214300", "4200903"],
-    "Litoral Sul": ["4215604"]
+    "Grande Florianópolis": [
+      "4201109",
+      "4214300",
+      "4200903",
+      "4215703",
+      "4200606",
+      "4211900",
+      "4216602",
+      "4205407"
+    ],
+    "Litoral Sul": [
+      "4215604"
+    ]
   },
   "candidate_cap_feed": "https://idapfile.mdr.gov.br/idap/api/rss/cap",
   "candidate_feed_verified": true,
@@ -44,7 +65,10 @@
   "failure_backoff_max_seconds": 1800,
   "collector_timeout_seconds": 90,
   "cms_format": "HTML",
-  "desktop_banner": {"width": 970, "height": 90},
+  "desktop_banner": {
+    "width": 970,
+    "height": 90
+  },
   "operations_review": "daily",
   "maintenance_review": "weekly"
 }
