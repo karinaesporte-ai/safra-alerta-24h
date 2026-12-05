@@ -32,7 +32,7 @@
   function faixa(root, s, central) {
     var st = estado(s), official = (s && s.link_oficial) || 'https://www.defesacivil.sc.gov.br/alerta/';
     root.textContent = '';
-    var box = el('div', 'sf-faixa sf-' + st);
+    var box = el('a', 'sf-faixa sf-' + st); box.href = central || official; box.target = '_top';
     var id = el('div', 'sf-id'); id.appendChild(el('span', '', 'Jornal da Cidade')); id.appendChild(el('strong', '', 'Defesa Civil 24H'));
     var body = el('div', 'sf-body'), line = el('div', 'sf-line'), meta = el('div', 'sf-meta');
     var badge = el('span', 'sf-sev'), tit = el('span', 'sf-tit');
@@ -52,7 +52,7 @@
       meta.textContent = 'Última consulta bem-sucedida: ' + hora(s.ultima_consulta_ok) + (falhas.length ? '. Sem resposta: ' + falhas.join(', ') + '; consulte o site oficial.' : '.') + (s.incertos.length ? ' Há aviso regional a confirmar.' : '');
     }
     line.appendChild(badge); line.appendChild(tit); body.appendChild(line); body.appendChild(meta);
-    var cta = el('a', 'sf-cta'); cta.href = central || official; cta.target = '_top';
+    var cta = el('span', 'sf-cta');
     cta.appendChild(el('b', '', 'Ver central')); cta.appendChild(el('span', '', 'Fontes oficiais e orientações'));
     box.appendChild(id); box.appendChild(body); box.appendChild(cta);
     if (s && s.simulacao) box.appendChild(el('span', 'sf-stamp', 'SIMULAÇÃO: NÃO É ALERTA REAL'));

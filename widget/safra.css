@@ -2,7 +2,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;font:16px/1.5 Barlow,system-ui,sans-serif;color:#0f1b2b;background:#fff}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
-.sf-faixa{position:relative;max-width:970px;height:90px;display:grid;grid-template-columns:150px minmax(0,1fr) 170px;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #0002}
+.sf-faixa{text-decoration:none;color:inherit;cursor:pointer;position:relative;max-width:970px;height:90px;display:grid;grid-template-columns:150px minmax(0,1fr) 170px;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #0002}
 .sf-id{background:var(--orange);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 14px;font:700 15px/1 "Barlow Condensed",sans-serif}
 .sf-id strong{font-size:24px;white-space:nowrap}
 .sf-body{padding:10px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border-left:10px solid var(--sev,#9aa7b4)}
@@ -15,6 +15,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margi
 .sf-stamp{position:absolute;right:178px;top:4px;font:700 11px Barlow,sans-serif;background:#111;color:#fff;padding:1px 6px;border-radius:2px}
 .sf-id strong{white-space:normal;line-height:1;font-size:21px}
 @media(max-width:700px){.sf-faixa{grid-template-columns:minmax(0,1fr) 92px}.sf-id{display:none}.sf-body{padding:6px 10px;gap:2px;border-left-width:6px}.sf-line{flex-wrap:wrap;gap:2px 8px}.sf-sev{font-size:13px;padding:0 6px}.sf-tit{font-size:14px;line-height:1.2;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.sf-meta{font-size:11px;line-height:1.25}.sf-cta{padding:0 8px;align-items:center;text-align:center;font-size:11px}.sf-cta b{font-size:16px}.sf-cta span{display:none}.sf-stamp{right:96px;top:2px;font-size:9px}}
+a.sf-faixa:hover .sf-cta{background:#1b416d}
 a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
