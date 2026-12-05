@@ -3,7 +3,7 @@
 name: coleta
 on:
   schedule:
-    - cron: "3-59/5 * * * *"   # a cada 5 min, fora do minuto cheio para fugir do pico
+    - cron: "*/5 * * * *"   # a cada 5 min (formato mais simples; o anterior nunca disparou)
   workflow_dispatch: {}
 concurrency:
   group: coleta
