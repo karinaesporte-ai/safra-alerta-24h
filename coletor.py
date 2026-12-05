@@ -82,7 +82,9 @@ def fetch(url, max_bytes, timeout, cond):
         ra = e.headers.get('Retry-After', '') if e.headers else ''
         raise FetchError(f'http_{e.code}', int(ra) if ra.isdigit() else 0)
     except (urllib.error.URLError, TimeoutError, OSError) as e:
-        raise FetchError(type(e).__name__)
+        reason = getattr(e, 'reason', e)
+        detail = type(reason).__name__ + ':' + str(getattr(reason, 'reason', '') or getattr(reason, 'errno', '') or '')
+        raise FetchError(('URLError:' if isinstance(e, urllib.error.URLError) else '') + detail[:60])
 
 
 # ---------------------------------------------------------------- adaptadores
