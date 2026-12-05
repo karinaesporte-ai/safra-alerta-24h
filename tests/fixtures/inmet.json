@@ -1,0 +1,15 @@
+{"_aviso": "FIXTURE DE TESTE. Campos copiados da API real do Inmet em 05/12/2026; avisos SIMULADOS.",
+ "hoje": [
+  {"id": 1, "codigo": "urn:oid:2.49.0.0.76.0.2026.99001.1", "referencia": null, "inicio": "2026-12-05 00:01", "fim": "2026-12-05 23:59",
+   "geocodes": "4215604,4205001,", "descricao": "Acumulado de Chuva", "severidade": "Perigo", "riscos": "Chuva entre 30 e 60 mm/h.",
+   "instrucoes": "Não enfrente áreas alagadas.", "alterado": "false", "encerrado": "false", "created_at": "2026-12-04T00:00:00.000Z"},
+  {"id": 2, "codigo": "urn:oid:2.49.0.0.76.0.2026.99002.1", "referencia": null, "inicio": "2026-12-05 18:00", "fim": "2026-12-05 23:59",
+   "geocodes": "4200804,4202081,", "descricao": "Tempestade", "severidade": "Perigo Potencial", "riscos": "", "instrucoes": "",
+   "alterado": "false", "encerrado": "false", "created_at": "2026-12-04T00:00:00.000Z"}
+ ],
+ "futuro": [
+  {"id": 3, "codigo": "urn:oid:2.49.0.0.76.0.2026.99003.1", "referencia": null, "inicio": "2026-12-06 00:01", "fim": "2026-12-06 23:59",
+   "geocodes": "4201109,", "descricao": "Tempestade", "severidade": "Perigo Potencial", "riscos": "Ventos de 40 a 60 km/h.",
+   "instrucoes": "Não se abrigue sob árvores.", "alterado": "false", "encerrado": "false", "created_at": "2026-12-05T00:00:00.000Z"}
+ ]
+}

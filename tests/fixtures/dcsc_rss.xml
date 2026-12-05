@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FIXTURE DE TESTE. Formato e frases copiados do RSS real da Defesa Civil SC; avisos que citam as 4 cidades são SIMULADOS. -->
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Arquivo de Alerta</title>
+<item><title>ATENÇÃO &#8211; 05/12 10:30 &#8211; TEMPORAIS com RAIOS e ALAGAMENTOS nas próximas 3 horas</title>
+<link>https://www.defesacivil.sc.gov.br/2026/12/05/atencao-teste-1/</link><pubDate>Sat, 05 Dec 2026 13:33:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.defesacivil.sc.gov.br/?p=90001</guid>
+<content:encoded><![CDATA[<p>ATENÇÃO &#8211; 05/12 10:30 &#8211; TEMPORAIS com RAIOS e ALAGAMENTOS para os municípios de Alfredo Wagner, Rancho Queimado e São Bonifácio nas próximas 3 horas. Ocorrências ligue 199 ou 193.</p><p>A Secretaria da Proteção e Defesa Civil segue monitorando.</p>]]></content:encoded></item>
+<item><title>OBSERVAÇÃO &#8211; 05/12 09:53 &#8211; RAJADAS DE VENTO nas próximas 6 horas.</title>
+<link>https://www.defesacivil.sc.gov.br/2026/12/05/observacao-teste-2/</link><pubDate>Sat, 05 Dec 2026 12:57:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.defesacivil.sc.gov.br/?p=90002</guid>
+<content:encoded><![CDATA[<p>OBSERVAÇÃO &#8211; 05/12 09:53 &#8211; RAJADAS DE VENTO de quadrante sul, com intensidade MODERADA (45 a 65 km/h), para as regiões do Litoral Norte, Grande Florianópolis e Baixo Vale do Itajaí nas próximas 6 horas. Ocorrências ligue 199 ou 193.</p><p>A Secretaria da Proteção e Defesa Civil segue monitorando.</p>]]></content:encoded></item>
+<item><title>ATENÇÃO &#8211; 05/12 11:00 &#8211; GRANIZO na próxima hora</title>
+<link>https://www.defesacivil.sc.gov.br/2026/12/05/atencao-teste-3/</link><pubDate>Sat, 05 Dec 2026 14:01:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.defesacivil.sc.gov.br/?p=90003</guid>
+<content:encoded><![CDATA[<p>ATENÇÃO &#8211; 05/12 11:00 &#8211; GRANIZO para os municípios de Santa Rosa do Sul, Praia Grande e Braço do Norte na próxima hora.</p><p>A Secretaria da Proteção e Defesa Civil segue monitorando.</p>]]></content:encoded></item>
+<item><title>OBSERVAÇÃO &#8211; 05/12 08:00 &#8211; CHUVA PERSISTENTE</title>
+<link>https://www.defesacivil.sc.gov.br/2026/12/05/observacao-teste-4/</link><pubDate>Sat, 05 Dec 2026 11:02:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.defesacivil.sc.gov.br/?p=90004</guid>
+<content:encoded><![CDATA[<p>OBSERVAÇÃO &#8211; 05/12 08:00 &#8211; CHUVA PERSISTENTE para o município de Santa Rosa de Lima. Ocorrências ligue 199 ou 193.</p><p>A Secretaria da Proteção e Defesa Civil segue monitorando.</p>]]></content:encoded></item>
+<item><title>ATENÇÃO &#8211; 02/12 17:28 &#8211; TEMPORAIS na próxima 1h30</title>
+<link>https://www.defesacivil.sc.gov.br/2026/12/02/atencao-teste-5/</link><pubDate>Wed, 02 Dec 2026 20:31:18 +0000</pubDate>
+<guid isPermaLink="false">https://www.defesacivil.sc.gov.br/?p=90005</guid>
+<content:encoded><![CDATA[<p>ATENÇÃO &#8211; 02/12 17:28 &#8211; TEMPORAIS com RAIOS para os municípios de Angelina, Major Gercino e Nova Trento na próxima 1h30.</p><p>A Secretaria da Proteção e Defesa Civil segue monitorando.</p>]]></content:encoded></item>
+</channel></rss>

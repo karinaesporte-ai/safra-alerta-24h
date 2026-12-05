@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FIXTURE DE TESTE. Estrutura copiada do feed real da IDAP em 05/12/2026; conteúdo dos avisos é SIMULADO. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Rss Idap</title>
+  <id>http://idapapi.mi.gov.br/api/rss/cap</id>
+  <updated>2026-12-05T14:00:00Z</updated>
+  <entry><title>CHUVAS INTENSAS</title><id>900001/2026</id><updated>2026-12-05T13:00:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900001/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T10:00:00-03:00</sent>
+      <status>Actual</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><category>Met</category><event>CHUVAS INTENSAS</event>
+        <urgency>Expected</urgency><severity>Severe</severity><certainty>Likely</certainty>
+        <onset>2026-12-05T10:00:00-03:00</onset><expires>2026-12-05T18:00:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName><headline>Chuva intensa em Angelina</headline>
+        <description>SIMULAÇÃO. Acumulados elevados.</description><instruction>Evite áreas de risco.</instruction>
+        <web>https://www.defesacivil.sc.gov.br/alerta/</web>
+        <area><areaDesc>Angelina/SC</areaDesc><polygon>-27.5,-48.9 -27.6,-48.9 -27.6,-49.0 -27.5,-48.9</polygon>
+          <geocode><valueName>IBGE</valueName><value>4200903</value></geocode></area></info></alert></content></entry>
+  <entry><title>CHUVAS INTENSAS</title><id>900002/2026</id><updated>2026-12-05T13:05:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900002/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T10:05:00-03:00</sent>
+      <status>Actual</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><event>CHUVAS INTENSAS</event><severity>Severe</severity>
+        <onset>2026-12-05T10:05:00-03:00</onset><expires>2026-12-05T20:00:00-03:00</expires>
+        <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+        <area><areaDesc>Lagamar/MG</areaDesc><geocode><valueName>IBGE</valueName><value>3137106</value></geocode></area></info></alert></content></entry>
+  <entry><title>ATUALIZAÇÃO</title><id>900003/2026</id><updated>2026-12-05T13:30:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900003/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T10:30:00-03:00</sent>
+      <status>Actual</status><msgType>Update</msgType><scope>Public</scope>
+      <references>CENAD-SEDEC,900001/2026,2026-12-05T10:00:00-03:00</references>
+      <info><language>pt-BR</language><event>CHUVAS INTENSAS</event><severity>Extreme</severity>
+        <onset>2026-12-05T10:30:00-03:00</onset><expires>2026-12-05T22:00:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName><headline>Chuva intensa em Angelina (atualizado)</headline>
+        <area><areaDesc>Angelina/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4200903</value></geocode></area></info></alert></content></entry>
+  <entry><title>DESLIZAMENTO</title><id>900004/2026</id><updated>2026-12-05T11:00:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900004/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T08:00:00-03:00</sent>
+      <status>Actual</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><event>DESLIZAMENTO</event><severity>Severe</severity>
+        <onset>2026-12-05T08:00:00-03:00</onset><expires>2026-12-05T20:00:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName><headline>Risco de deslizamento em Rancho Queimado</headline>
+        <area><areaDesc>Rancho Queimado/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4214300</value></geocode></area></info></alert></content></entry>
+  <entry><title>CANCELAMENTO</title><id>900005/2026</id><updated>2026-12-05T13:40:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900005/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T10:40:00-03:00</sent>
+      <status>Actual</status><msgType>Cancel</msgType><scope>Public</scope>
+      <references>CENAD-SEDEC,900004/2026,2026-12-05T08:00:00-03:00</references>
+      <info><language>pt-BR</language><event>DESLIZAMENTO</event><severity>Minor</severity>
+        <senderName>Defesa Civil de Santa Catarina</senderName>
+        <area><areaDesc>Rancho Queimado/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4214300</value></geocode></area></info></alert></content></entry>
+  <entry><title>CHUVAS INTENSAS</title><id>900006/2026</id><updated>2026-12-05T12:00:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900006/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T09:00:00-03:00</sent>
+      <status>Actual</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><event>CHUVAS INTENSAS</event><severity>Severe</severity>
+        <onset>2026-12-05T09:00:00-03:00</onset><expires>2036-12-05T09:30:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName><headline>Vigência com ano trocado (caso real visto em MG)</headline>
+        <area><areaDesc>Anitápolis/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4201109</value></geocode></area></info></alert></content></entry>
+  <entry><title>EXERCÍCIO</title><id>900007/2026</id><updated>2026-12-05T12:30:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900007/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T09:30:00-03:00</sent>
+      <status>Exercise</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><event>SIMULADO</event><severity>Severe</severity>
+        <onset>2026-12-05T09:30:00-03:00</onset><expires>2026-12-05T23:00:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName>
+        <area><areaDesc>Santa Rosa de Lima/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4215604</value></geocode></area></info></alert></content></entry>
+  <entry><title>XSS</title><id>900008/2026</id><updated>2026-12-05T12:40:00Z</updated>
+    <content type="text/xml"><alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+      <identifier>900008/2026</identifier><sender>CENAD-SEDEC</sender><sent>2026-12-05T09:40:00-03:00</sent>
+      <status>Actual</status><msgType>Alert</msgType><scope>Public</scope>
+      <info><language>pt-BR</language><event>VENDAVAL</event><severity>Moderate</severity>
+        <onset>2026-12-05T09:40:00-03:00</onset><expires>2026-12-05T21:00:00-03:00</expires>
+        <senderName>Defesa Civil de Santa Catarina</senderName><headline>&lt;img src=x onerror=alert(1)&gt;Vendaval</headline>
+        <web>javascript:alert(1)</web>
+        <area><areaDesc>Santa Rosa de Lima/SC</areaDesc><geocode><valueName>IBGE</valueName><value>4215604</value></geocode></area></info></alert></content></entry>
+</feed>

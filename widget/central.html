@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defesa Civil 24H</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="safra.css"></head>
+<body><div class="wrap">
+<h1>Jornal da Cidade: Defesa Civil 24H</h1>
+<p>Avisos oficiais para Anitápolis, Rancho Queimado, Angelina e Santa Rosa de Lima, reproduzidos da IDAP, do Inmet e da Defesa Civil de Santa Catarina. Não substitui os canais oficiais. Emergência: Defesa Civil 199, Bombeiros 193 (números da Defesa Civil SC).</p>
+<div class="chips" id="chips" role="group" aria-label="Filtrar por município">
+<button type="button" data-c="" aria-pressed="true">Todas as quatro</button><button type="button" data-c="Anitápolis">Anitápolis</button><button type="button" data-c="Rancho Queimado">Rancho Queimado</button><button type="button" data-c="Angelina">Angelina</button><button type="button" data-c="Santa Rosa de Lima">Santa Rosa de Lima</button>
+</div>
+<div id="central" aria-live="polite"><p>Carregando. Se não aparecer, consulte <a href="https://www.defesacivil.sc.gov.br/alerta/">defesacivil.sc.gov.br/alerta</a>.</p></div>
+</div>
+<script src="safra.js" data-src="https://raw.githubusercontent.com/karinaesporte-ai/safra-alerta-24h/dados/alertas.json"></script>
+<script>Safra.central(document.getElementById('central'), document.getElementById('chips'));</script>
+</body></html>

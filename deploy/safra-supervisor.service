@@ -1,0 +1,20 @@
+# /etc/systemd/system/safra-supervisor.service
+# Só ativar depois da autorização da Karina e com production_enabled=true no config.json.
+[Unit]
+Description=SAFRA ALERTA 24H: supervisor do coletor de alertas oficiais
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=safra
+WorkingDirectory=/opt/safra
+ExecStart=/usr/bin/python3 -I /opt/safra/supervisor.py --state-dir /var/lib/safra/health --interval 120 --timeout 90 --authorized -- /usr/bin/python3 -I /opt/safra/coletor.py --db /var/lib/safra/safra.db --out /var/www/safra/alertas.json
+Restart=always
+RestartSec=30
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/safra /var/www/safra
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

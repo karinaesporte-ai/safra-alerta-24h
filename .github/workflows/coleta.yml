@@ -1,0 +1,47 @@
+# SAFRA ALERTA 24H: coleta agendada no GitHub Actions (gratuito em repositório público).
+# Roda sem Claude e sem computador ligados. O GitHub pode atrasar ou pular execuções em horários de pico.
+name: coleta
+on:
+  schedule:
+    - cron: "3-59/5 * * * *"   # a cada 5 min, fora do minuto cheio para fugir do pico
+  workflow_dispatch: {}
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar banco e snapshot anteriores (ramo dados)
+        run: |
+          mkdir -p data public
+          if git fetch --depth=1 origin dados 2>/dev/null; then
+            git show FETCH_HEAD:safra.db > data/safra.db || true
+            git show FETCH_HEAD:alertas.json > public/alertas.json || true
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar
+        id: col
+        run: |
+          set +e
+          SAFRA_PRODUCTION=1 python -I coletor.py --db data/safra.db --out public/alertas.json | tee resultado.json
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Publicar no ramo dados (um commit só, sem crescer o repositório)
+        if: always()
+        run: |
+          test -f public/alertas.json || exit 0
+          cd "$(mktemp -d)"
+          git init -q -b dados
+          cp "$GITHUB_WORKSPACE/public/alertas.json" "$GITHUB_WORKSPACE/data/safra.db" "$GITHUB_WORKSPACE/resultado.json" .
+          git -c user.name="safra-bot" -c user.email="safra-bot@users.noreply.github.com" add -A
+          git -c user.name="safra-bot" -c user.email="safra-bot@users.noreply.github.com" commit -qm "coleta $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dados
+      - name: Falha registrada
+        if: steps.col.outputs.code != '0'
+        run: cat resultado.json && exit 1

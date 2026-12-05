@@ -1,0 +1,49 @@
+{
+  "version": "2.1",
+  "timezone": "America/Sao_Paulo",
+  "municipalities": {"4201109": "Anitápolis", "4214300": "Rancho Queimado", "4200903": "Angelina", "4215604": "Santa Rosa de Lima"},
+  "official_alerts_page": "https://www.defesacivil.sc.gov.br/alerta/",
+  "sources": {
+    "idap_cap": {
+      "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap",
+      "verified_live": "2026-12-05T15:54Z",
+      "notes": "Atom com CAP 1.2 embutido; geocode IBGE explícito; janela de cerca de 12 h; cerca de 6,6 MB por leitura",
+      "max_bytes": 20000000,
+      "enabled": true
+    },
+    "inmet": {
+      "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
+      "verified_live": "2026-12-05T15:52Z",
+      "notes": "JSON hoje/futuro; campo geocodes com códigos IBGE; sem termos de uso publicados",
+      "max_bytes": 5000000,
+      "enabled": true
+    },
+    "dcsc_rss": {
+      "url": "https://www.defesacivil.sc.gov.br/categoria/alerta/feed/",
+      "verified_live": "2026-12-05T15:50Z",
+      "notes": "RSS WordPress; municípios e vigência em texto livre; 10 itens por leitura",
+      "max_bytes": 3000000,
+      "enabled": true
+    }
+  },
+  "dcsc_region_candidates": {
+    "_aviso": "Mapa NÃO confirmado pela Defesa Civil SC. Avisos que citam só a região ficam sempre como abrangência incerta.",
+    "Grande Florianópolis": ["4201109", "4214300", "4200903"],
+    "Litoral Sul": ["4215604"]
+  },
+  "candidate_cap_feed": "https://idapfile.mdr.gov.br/idap/api/rss/cap",
+  "candidate_feed_verified": true,
+  "target_poll_seconds": 300,
+  "stale_after_seconds": 2700,
+  "max_plausible_validity_days": 7,
+  "production_enabled": false,
+  "publish_validated_widget_alerts_after_approval": true,
+  "publish_news_to_cms": false,
+  "push_to_readers": false,
+  "failure_backoff_max_seconds": 1800,
+  "collector_timeout_seconds": 90,
+  "cms_format": "HTML",
+  "desktop_banner": {"width": 970, "height": 90},
+  "operations_review": "daily",
+  "maintenance_review": "weekly"
+}

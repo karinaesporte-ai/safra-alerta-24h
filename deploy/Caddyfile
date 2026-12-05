@@ -1,0 +1,12 @@
+# Caddy emite o certificado HTTPS sozinho. Trocar o domínio pelo subdomínio aprovado.
+alertas.SEU-DOMINIO.com.br {
+	root * /var/www/safra
+	file_server
+	header /alertas.json Cache-Control "public, max-age=60"
+	header Content-Security-Policy "default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-ancestors https://jornaldacidadesc.com.br https://www.jornaldacidadesc.com.br"
+	header X-Content-Type-Options nosniff
+	handle /health.json {
+		root * /var/lib/safra/health
+		file_server
+	}
+}
