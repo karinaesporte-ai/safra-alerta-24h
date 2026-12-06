@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-06T16:30:24+00:00",
+ "simulacao": false,
+ "estado": "parcial",
+ "ultima_consulta_ok": "2026-12-06T16:30:24+00:00",
+ "fontes": {
+  "idap_cap": {
+   "last_attempt": "2026-12-06T16:30:24+00:00",
+   "last_success": "2026-12-06T16:30:24+00:00",
+   "ok": true,
+   "error": null,
+   "items": 0
+  },
+  "inmet": {
+   "last_attempt": "2026-12-06T16:30:24+00:00",
+   "last_success": "2026-12-06T16:30:24+00:00",
+   "ok": true,
+   "error": null,
+   "items": 1
+  },
+  "dcsc_rss": {
+   "last_attempt": "2026-12-06T16:30:24+00:00",
+   "last_success": null,
+   "ok": false,
+   "error": "URLError:TimeoutError:",
+   "items": null
+  }
+ },
+ "ativos": [],
+ "proximos": [
+  {
+   "area": "",
+   "cities": [
+    "4200606",
+    "4200903",
+    "4201109",
+    "4205407",
+    "4211900",
+    "4214300",
+    "4215604",
+    "4215703",
+    "4216602"
+   ],
+   "description": "['Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.']",
+   "event": "Tempestade",
+   "evidence": "geocode_ibge",
+   "evidence_text": "Código IBGE no campo geocodes do Inmet: 4200606, 4200903, 4201109, 4205407, 4211900, 4214300, 4215604, 4215703, 4216602",
+   "instructions": "['Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ', 'Evite usar aparelhos eletrônicos ligados à tomada. ', 'Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).']",
+   "issued_at": null,
+   "msg_type": "Alert",
+   "references": [],
+   "sender": "Inmet",
+   "severity": "Perigo Potencial",
+   "source": "inmet",
+   "source_id": "urn:oid:2.49.0.0.76.0.2026.28830.1",
+   "status": "Actual",
+   "title": "Tempestade",
+   "url": "https://alertas2.inmet.gov.br/",
+   "valid_from": "2026-12-07T03:00:00+00:00",
+   "valid_until": "2026-12-08T02:59:00+00:00",
+   "validity": "oficial",
+   "municipios": [
+    "Águas Mornas",
+    "Angelina",
+    "Anitápolis",
+    "Florianópolis",
+    "Palhoça",
+    "Rancho Queimado",
+    "Santa Rosa de Lima",
+    "Santo Amaro da Imperatriz",
+    "São José"
+   ]
+  }
+ ],
+ "incertos": [],
+ "historico": [],
+ "municipios": {
+  "4201109": "Anitápolis",
+  "4214300": "Rancho Queimado",
+  "4200903": "Angelina",
+  "4215604": "Santa Rosa de Lima",
+  "4215703": "Santo Amaro da Imperatriz",
+  "4200606": "Águas Mornas",
+  "4211900": "Palhoça",
+  "4216602": "São José",
+  "4205407": "Florianópolis"
+ },
+ "link_oficial": "https://www.defesacivil.sc.gov.br/alerta/",
+ "cobertura": "Fontes automáticas: IDAP (CAP), Inmet e RSS da Defesa Civil SC. Avisos fora delas não aparecem aqui."
+}
